@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 stash
+# ESLint
+.eslintcache

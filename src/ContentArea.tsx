@@ -1,3 +1,4 @@
+import { ReactComponent as Anfahrtsskizze } from './assets/anfahrt.svg'
 import { Image, IconSize } from './components/Image'
 import { sectionLinks } from './sectionLinks'
 
@@ -114,64 +115,50 @@ export const ContentArea = () => {
         <li>- OsLo - Osteopathie & Logopädie</li>
       </ul>
       <h1 id={sectionLinks.anfahrt}>Anfahrt</h1>
+      <Anfahrtsskizze className="w-full max-w-[320px]" />
       <p>Seit 1.11.2024 befindet sich die Praxis in der Neuffenstraße 9 in 72336 Balingen</p>
       <p>Kostenlose Parkmöglichkeiten finden sich entlang der Neuffenstraße und der Roßbergstraße.</p>
       <p>Nach Absprache ist der Zugang über einen Nebeneingang in der Roßbergstraße auch barrierefrei möglich.</p>
-      <h1 id={sectionLinks.impressum}>Impressum</h1>
-      <p>Angaben gemäß § 5 TMG</p>
-      <p>Corinna Dinkel</p>
-      <p>Staatlich anerkannte Logopädin</p>
-      <p>Neuffenstraße 9</p>
-      <p>72336 Balingen</p>
-      <p>+49 (0) 7433/9670554</p>
-      <p>info@stimmcoaching-logopaedie.de</p>
-      <p>Berufsbezeichnung und berufsrechtliche Regelungen</p>
-      <p>Staatlich anerkannte Logopädin</p>
-      <p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</p>
-      <p>Corinna Dinkel</p>
-      <p>Neuffenstraße 9</p>
-      <p>72336 Balingen</p>
-      <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-      <p>Haftung für Inhalte</p>
-      <p>Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.
-        Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet,
-        übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
-        Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.
-        Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich.
-        Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>
-      <p>Urheberrecht</p>
-      <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht.
-        Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
-        Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.
-        Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet.
-        Insbesondere werden Inhalte Dritter als solche gekennzeichnet.
-        Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis.
-        Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.</p>
+      <section className='space-y-8 [&>p]:text-sm'>
+        <h1 id={sectionLinks.impressum}>Impressum</h1>
+        <p>
+          Angaben gemäß § 5 DDG<br />
+          Corinna Dinkel<br />
+          Privatpraxis für Stimmcoaching & Logopädie<br />
+          Neuffenstraße 9<br />
+          72336 Balingen<br />
+          +49 (0) 7433/9670554<br />
+          info@stimmcoaching-logopaedie.de
+        </p>
+        <h2>Berufsbezeichnung und berufsrechtliche Regelungen</h2>
+        <p>
+          Gesetzliche Berufsbezeichnung: Logopädin<br />
+          Verliehen in der Bundesrepublik Deutschland<br />
+          Zuständige Aufsichtsbehörde: Regierungspräsidium Tübingen, Konrad-Adenauer-Straße 20, 72072 Tübingen<br />
+          Berufsrechtliche Regelung: Gesetz über den Beruf des Logopäden (LogopG), einsehbar unter gesetze-im-internet.de/logopg
+        </p>
+        <h2>Verbraucherstreitbeilegung</h2>
+        <p>Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+      </section>
       <section className='space-y-8 [&>p]:text-sm'>
         <h1 id={sectionLinks.datenschutz}>Datenschutzerklärung</h1>
-        <h2>Einleitung und allgemeine Angaben</h2>
         <p>
-          Vielen Dank für Ihr Interesse an meiner Website.
-          Der Schutz Ihrer personenbezogenen Daten ist mir ein sehr wichtiges Anliegen.
-          Im Folgenden finden Sie Informationen zum Umgang mit Ihren Daten, die durch Ihre Nutzung meiner Website erfasst werden.
-          Die Verarbeitung Ihrer Daten erfolgt entsprechend den gesetzlichen Regelungen zum Datenschutz.
+          Der Schutz Ihrer personenbezogenen Daten ist mir ein wichtiges Anliegen.
+          Diese Website setzt <strong>keine Cookies</strong> und verwendet weder Tracking- noch Analysewerkzeuge.
+          Es werden auch keine Inhalte von Drittanbietern nachgeladen – also keine externen Schriftarten, Karten, Videos oder Social-Media-Elemente.
         </p>
-        <p>Verantwortliche Stelle im Sinne des Datenschutzrechts</p>
-        <p>Privatpraxis für Stimmcoaching & Logopädie</p>
-        <p>Corinna Dinkel</p>
-        <p>Neuffenstraße 9</p>
-        <p>72336 Balingen</p>
-        <p>info@stimmcoaching-logopaedie.de</p>
-        <p>07433/9670554</p>
-        <h2>Begriffsbestimmungen</h2>
+        <h2>Verantwortliche Stelle</h2>
         <p>
-          In dieser Datenschutzerklärung werden in der Regel die offiziellen Begriffe der Datenschutzgrundverordnung (DSGVO) verwendet.
-          Die offiziellen Begriffsbestimmungen werden in Art. 4 DSGVO erläutert.
+          Corinna Dinkel<br />
+          Privatpraxis für Stimmcoaching & Logopädie<br />
+          Neuffenstraße 9<br />
+          72336 Balingen<br />
+          07433/9670554<br />
+          info@stimmcoaching-logopaedie.de
         </p>
-        <h2>Datenverarbeitung durch den Besuch meiner Website</h2>
+        <h2>Server-Logfiles</h2>
         <p>
-          Wenn Sie meine Webseiten aufrufen, ist es technisch notwendig, dass über Ihren Internetbrowser Daten an einen Webserver übermittelt werden.
-          Folgende Daten werden während einer laufenden Verbindung zur Kommunikation zwischen Ihrem Internetbrowser und dem Webserver aufgezeichnet:
+          Beim Aufruf dieser Website übermittelt Ihr Browser technisch notwendige Daten an den Webserver, die dort in sogenannten Logfiles gespeichert werden:
         </p>
         <ul className='text-sm'>
           <li>Datum und Uhrzeit der Anforderung</li>
@@ -179,30 +166,45 @@ export const ContentArea = () => {
           <li>Seite, von der aus die Datei angefordert wurde</li>
           <li>Zugriffsstatus</li>
           <li>Verwendeter Webbrowser und verwendetes Betriebssystem</li>
-          <li>(Vollständige) IP-Adresse des anfordernden Rechners</li>
+          <li>IP-Adresse des anfordernden Rechners</li>
           <li>Übertragene Datenmenge</li>
         </ul>
         <p>
-          Die aufgelisteten Daten erhebt der Webserver, um einen reibungslosen Verbindungsaufbau der Website zu gewährleisten und eine komfortable Nutzung meiner Website durch die Nutzer zu ermöglichen.
-          Zudem dient die Logdatei der Auswertung der Systemsicherheit und -stabilität sowie administrativen Zwecken.
-          Rechtsgrundlage für die vorübergehende Speicherung der Daten bzw. der Logfiles ist Art. 6 Abs. 1 lit. f DSGVO.
+          Diese Daten sind für den Verbindungsaufbau technisch erforderlich und dienen daneben der Systemsicherheit und -stabilität.
+          Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren und störungsfreien Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO).
+          Ich werte diese Daten nicht aus und führe sie nicht mit anderen Datenquellen zusammen.
+          Sie werden vom Hosting-Anbieter automatisch gelöscht, sobald sie für die genannten Zwecke nicht mehr erforderlich sind.
+        </p>
+        <h2>Hosting</h2>
+        <p>
+          Diese Website wird bei Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, USA, gehostet.
+          Netlify verarbeitet die oben genannten Logfile-Daten in meinem Auftrag auf Grundlage eines Vertrags zur Auftragsverarbeitung nach Art. 28 DSGVO.
+          Dabei können Daten in die USA übermittelt werden.
+          Netlify ist unter dem EU-U.S. Data Privacy Framework zertifiziert; die Übermittlung stützt sich damit auf den Angemessenheitsbeschluss der EU-Kommission nach Art. 45 DSGVO.
+          Ergänzend verwendet Netlify die Standardvertragsklauseln der EU-Kommission nach Art. 46 Abs. 2 lit. c DSGVO.
+        </p>
+        <h2>Kontaktaufnahme</h2>
+        <p>
+          Wenn Sie mich per E-Mail oder Telefon kontaktieren, verarbeite ich Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage
+          (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und lösche sie, sobald der Vorgang abgeschlossen ist und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.
+          Bitte beachten Sie, dass unverschlüsselte E-Mails auf dem Übertragungsweg von Dritten mitgelesen werden können.
+          Angaben zu Ihrer Gesundheit senden Sie mir daher bitte nicht per E-Mail, sondern besprechen diese telefonisch oder persönlich.
         </p>
         <h2>SSL- bzw. TLS-Verschlüsselung</h2>
         <p>
-          Aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte, die Sie an uns als Seitenbetreiber senden, nutzt unsere Website eine SSL-bzw. TLS-Verschlüsselung.
-          Damit sind Daten, die Sie über diese Website übermitteln, für Dritte nicht mitlesbar. Sie erkennen eine verschlüsselte Verbindung an der „https://“ Adresszeile Ihres Browsers und am Schloss-Symbol in der Browserzeile.
+          Diese Website wird ausschließlich verschlüsselt übertragen.
+          Sie erkennen das am „https://“ in der Adresszeile Ihres Browsers und am Schloss-Symbol.
         </p>
-        <h2>Plugins und Tools</h2>
-        <p>Google Web Fonts</p>
+        <h2>Ihre Rechte</h2>
         <p>
-          Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten so genannte Web Fonts, die von Google bereitgestellt werden.
-          Beim Aufruf einer Seite lädt Ihr Browser die benötigten Web Fonts in ihren Browsercache, um Texte und Schriftarten korrekt anzuzeigen.
-          Zu diesem Zweck muss der von Ihnen verwendete Browser Verbindung zu den Servern von Google aufnehmen.
-          Hierdurch erlangt Google Kenntnis darüber, dass über Ihre IP-Adresse unsere Website aufgerufen wurde.
-          Die Nutzung von Google Web Fonts erfolgt im Interesse einer einheitlichen und ansprechenden Darstellung unserer Online-Angebote.
-          Dies stellt ein berechtigtes Interesse im Sinne von Art. 6 Abs. 1 lit. f DSGVO dar.
-          Wenn Ihr Browser Web Fonts nicht unterstützt, wird eine Standardschrift von Ihrem Computer genutzt.
-          Weitere Informationen zu Google Web Fonts finden Sie unter https://developers.google.com/fonts/faq und in der Datenschutzerklärung von Google: https://policies.google.com/privacy?hl=de.
+          Sie haben jederzeit das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO),
+          Einschränkung der Verarbeitung (Art. 18 DSGVO) und Datenübertragbarkeit (Art. 20 DSGVO).
+          Der Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO können Sie nach Art. 21 DSGVO widersprechen.
+          Wenden Sie sich dazu bitte an die oben genannte verantwortliche Stelle.
+        </p>
+        <p>
+          Unabhängig davon steht Ihnen ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu, für Baden-Württemberg beim
+          Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart.
         </p>
       </section>
     </div >
