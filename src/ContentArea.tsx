@@ -1,22 +1,28 @@
 import { ReactComponent as Anfahrtsskizze } from './assets/anfahrt.svg'
-import { Image, IconSize } from './components/Image'
+import front1 from './assets/Front1.jpg?w=280;560;840;1120&format=webp&as=img'
+import logo1 from './assets/Logo1.jpg?w=280;560;840;1120&format=webp&as=img'
+import logo2 from './assets/Logo2.png?w=280;560;840;1120&format=webp&as=img'
+import mic from './assets/Mic.jpg?w=280;560;840;1120&format=webp&as=img'
+import ueberMich from './assets/UeberMich.jpg?w=280;560;840;1120&format=webp&as=img'
+import { Image, IconSize, responsiveImageClass } from './components/Image'
 import { sectionLinks } from './sectionLinks'
 
 export const ContentArea = () => {
-  // todo: sections, google font direkt einbetten und absatz streichen, menu zentrieren und auf größeren screens immer anzeigen, bilder responsive
+  // todo: sections, menu zentrieren und auf größeren screens immer anzeigen
   return (
     <div className="flex max-w-[1000px] flex-col items-center justify-center space-y-8 px-8 pb-8 text-center">
       <Image
-        src="/Front1.jpg"
+        source={front1}
         alt="Corinna Dinkel"
         size={IconSize.md}
+        eager
       />
       <h1>Herzlich Willkommen in der Privatpraxis für Stimmcoaching & Logopädie</h1>
       <span className='italic'> Individuell - ganzheitlich - ressourcenorientiert</span>
       <h1 id={sectionLinks.stimmCoaching}>Stimmcoaching</h1>
       <p >Ihre Stimme ist Ihre Visitenkarte und ein nicht zu unterschätzender Erfolgsfaktor.</p>
       <Image
-        src="/Mic.jpg"
+        source={mic}
         alt="Mikrophon"
         size={IconSize.md}
       />
@@ -42,7 +48,7 @@ export const ContentArea = () => {
       </p>
       <h1 id={sectionLinks.logopaedie}>Logopädie</h1>
       <Image
-        src="/Logo1.jpg"
+        source={logo1}
         alt="Logopädie mit Spiegel"
         size={IconSize.md}
       />
@@ -63,7 +69,7 @@ export const ContentArea = () => {
         <li>- Aphasie</li>
       </ul>
       <Image
-        src="/Logo2.png"
+        source={logo2}
         alt="Logopädie mit Handpuppe"
         size={IconSize.md}
       />
@@ -99,7 +105,7 @@ export const ContentArea = () => {
       <p>2012-2015: Tätigkeit in logopädischer Praxis in Weißenhorn, Kooperation mit Frühförderstelle</p>
       <p>2008-2011: Ausbildung zur Logopädin an der staatlich anerkannten Schule für Logopädie des Universitätsklinikums Ulm</p>
       <p>1987: In Balingen geboren</p>
-      <Image src="/UeberMich.jpg" alt="Corinna Dinkel" size={IconSize.md} />
+      <Image source={ueberMich} alt="Corinna Dinkel" size={IconSize.md} />
       <h2>Fachliche Spezialisierungen:</h2>
       <ul>
         <li>- Stimmarbeit nach Prof. Linklater, die Befreiung der natürlichen Stimme</li>
@@ -115,7 +121,7 @@ export const ContentArea = () => {
         <li>- OsLo - Osteopathie & Logopädie</li>
       </ul>
       <h1 id={sectionLinks.anfahrt}>Anfahrt</h1>
-      <Anfahrtsskizze className="w-full max-w-[320px]" />
+      <Anfahrtsskizze className={responsiveImageClass} />
       <p>Seit 1.11.2024 befindet sich die Praxis in der Neuffenstraße 9 in 72336 Balingen</p>
       <p>Kostenlose Parkmöglichkeiten finden sich entlang der Neuffenstraße und der Roßbergstraße.</p>
       <p>Nach Absprache ist der Zugang über einen Nebeneingang in der Roßbergstraße auch barrierefrei möglich.</p>
