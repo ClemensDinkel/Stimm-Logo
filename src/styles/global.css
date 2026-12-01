@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+
+/* Must stay in @layer base: unlayered CSS would override Tailwind v4 utilities (e.g. w-fit on links). */
+@layer base {
+  h1 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    padding: 0 0.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+    padding: 0 0.5rem;
+  }
+
+  p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    padding: 0 0.5rem;
+  }
+
+  ul {
+    max-width: 600px;
+    padding: 0 0.5rem;
+  }
+
+  li {
+    padding: 0 0.5rem;
+  }
+
+  a {
+    width: 140px;
+    padding: 0 0.5rem;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+@theme {
+  --color-brand: #56070c;
+  --fade-edge: 16px;
+}
+
+@utility bg-fade-down {
+  background-image: linear-gradient(to bottom, var(--color-brand) calc(100% - var(--fade-edge)), transparent);
+}
+
+@utility bg-fade-up {
+  background-image: linear-gradient(to top, var(--color-brand) calc(100% - var(--fade-edge)), transparent);
+}

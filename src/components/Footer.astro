@@ -1,0 +1,16 @@
+---
+import iconEmail from '../assets/Icon_E-Mail.png'
+import iconTelefon from '../assets/Icon_Telefon.png'
+import Icon from './Icon.astro'
+---
+
+<footer class="fixed bottom-0 left-0 flex w-full items-center justify-center gap-2 rounded-t-lg bg-fade-up px-2 py-4 text-xs text-white">
+  <a href="tel:+4974339670554" class="flex w-fit items-center gap-2">
+    <Icon src={iconTelefon} alt="Telefon" />
+    <div>+49 (0) 7433/9670554</div>
+  </a>
+  <a href="mailto:info@stimmcoaching-logopaedie.de" class="flex w-fit items-center gap-2">
+    <Icon src={iconEmail} alt="Email" />
+    info@&#8203;stimmcoaching-&#8203;logopaedie.de
+  </a>
+</footer>

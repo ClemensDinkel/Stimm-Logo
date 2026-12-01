@@ -1,0 +1,94 @@
+---
+import { sectionLinks } from '../sectionLinks'
+
+const links = [
+  [
+    { href: sectionLinks.home, label: 'Home' },
+    { href: sectionLinks.stimmCoaching, label: 'Stimmcoaching' }
+  ],
+  [
+    { href: sectionLinks.logopaedie, label: 'Logopädie' },
+    { href: sectionLinks.vortraege, label: 'Vorträge & Workshops' }
+  ],
+  [
+    { href: sectionLinks.ueber, label: 'Über mich' },
+    { href: sectionLinks.anfahrt, label: 'Anfahrt' }
+  ],
+  [
+    { href: sectionLinks.impressum, label: 'Impressum' },
+    { href: sectionLinks.datenschutz, label: 'Datenschutz' }
+  ]
+]
+
+const burgerButtonClass = 'mr-4 w-fit cursor-pointer self-end rounded-lg'
+---
+
+{/*
+  Native popover: the panel renders in the top layer and covers the open button, so it has its own close button.
+  Keep bg-transparent on the panel, the UA default background (Canvas) would turn the fade-out white.
+*/}
+<div class="fixed top-0 right-0 z-10 flex w-full flex-col">
+  <button
+    type="button"
+    popovertarget="main-menu"
+    popovertargetaction="show"
+    aria-label="Menü"
+    class:list={[burgerButtonClass, 'bg-white/80']}
+  >
+    <svg
+      class="h-[60px]"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path>
+    </svg>
+  </button>
+</div>
+
+<div
+  id="main-menu"
+  popover
+  class="inset-x-0 top-0 bottom-auto m-0 h-auto w-full max-w-none flex-col rounded-b-lg border-0 bg-transparent bg-fade-down p-0 text-white open:flex"
+>
+  <button
+    type="button"
+    popovertarget="main-menu"
+    popovertargetaction="hide"
+    aria-label="Menü schließen"
+    class:list={[burgerButtonClass, 'bg-brand']}
+  >
+    <svg
+      class="h-[60px]"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path>
+    </svg>
+  </button>
+  <nav aria-label="Hauptmenü" class="rounded-lg p-4">
+    <div class="flex flex-wrap justify-center gap-8">
+      {links.map((group) => (
+        <div class="flex gap-8">
+          {group.map((link) => (
+            <a href={`#${link.href}`}>{link.label}</a>
+          ))}
+        </div>
+      ))}
+    </div>
+  </nav>
+</div>
+
+<script>
+  const menu = document.getElementById('main-menu')
+  menu?.addEventListener('click', (event) => {
+    if (event.target instanceof HTMLAnchorElement) menu.hidePopover()
+  })
+</script>
