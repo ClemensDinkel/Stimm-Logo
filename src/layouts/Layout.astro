@@ -16,6 +16,22 @@ const structuredData = {
   telephone: '+4974339670554',
   email: 'info@stimmcoaching-logopaedie.de',
   image: ogImage,
+  logo: new URL('/icon.png', siteUrl).href,
+  medicalSpecialty: 'SpeechPathology',
+  knowsAbout: [
+    'Logopädie',
+    'Stimmcoaching',
+    'Stimmtherapie',
+    'Sprachentwicklungsstörung',
+    'Aussprachestörung',
+    'Stottern',
+    'Poltern',
+    'Stimmstörung',
+    'Gesichtslähmung',
+    'Dysarthrie',
+    'Aphasie',
+    'Schlucktherapie'
+  ],
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Neuffenstraße 9',
@@ -52,6 +68,7 @@ const structuredData = {
     <link rel="canonical" href={siteUrl} />
 
     <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#56070C" />
 
     <meta property="og:type" content="website" />

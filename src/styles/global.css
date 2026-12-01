@@ -2,14 +2,15 @@
 
 /* Must stay in @layer base: unlayered CSS would override Tailwind v4 utilities (e.g. w-fit on links). */
 @layer base {
-  h1 {
+  h1,
+  h2 {
     font-size: 1.5rem;
     line-height: 2rem;
     font-weight: 700;
     padding: 0 0.5rem;
   }
 
-  h2 {
+  h3 {
     font-size: 1.25rem;
     line-height: 1.75rem;
     font-weight: 600;
