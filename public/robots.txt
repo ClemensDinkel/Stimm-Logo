@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stimmcoaching-logopaedie.de/sitemap.xml
+Sitemap: https://stimmcoaching-logopaedie.de/sitemap-index.xml

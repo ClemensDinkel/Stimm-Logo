@@ -1,0 +1,34 @@
+---
+import Logo from '../assets/Corinna Dinkel-01.svg'
+import Footer from '../components/Footer.astro'
+import Menu from '../components/Menu.astro'
+import Layout from '../layouts/Layout.astro'
+import Anfahrt from '../sections/Anfahrt.astro'
+import Intro from '../sections/Intro.astro'
+import Logopaedie from '../sections/Logopaedie.astro'
+import Rechtliches from '../sections/Rechtliches.astro'
+import Stimmcoaching from '../sections/Stimmcoaching.astro'
+import UeberMich from '../sections/UeberMich.astro'
+import Vortraege from '../sections/Vortraege.astro'
+import { sectionLinks } from '../sectionLinks'
+---
+
+<Layout>
+  <div
+    id={sectionLinks.home}
+    class="mx-auto flex h-full max-w-[1000px] flex-col items-center justify-center overflow-auto text-lg text-brand"
+  >
+    <Menu />
+    <Logo class="h-[200px]" />
+    <main class="flex max-w-[1000px] flex-col items-center justify-center space-y-8 px-8 pb-8 text-center">
+      <Intro />
+      <Stimmcoaching />
+      <Logopaedie />
+      <Vortraege />
+      <UeberMich />
+      <Anfahrt />
+      <Rechtliches />
+    </main>
+    <Footer />
+  </div>
+</Layout>
